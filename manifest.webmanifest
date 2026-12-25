@@ -1,0 +1,11 @@
+{
+  "name": "Lueur OS",
+  "short_name": "Lueur OS",
+  "description": "La version de Claude, powered by modestOS. Compatible Xsharing.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#0D0A14",
+  "theme_color": "#0D0A14",
+  "lang": "fr",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
